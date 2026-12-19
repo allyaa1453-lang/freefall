@@ -1,0 +1,6 @@
+.gradle/
+build/
+build-cli/
+local.properties
+*.keystore
+*.jks
